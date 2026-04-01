@@ -8,7 +8,7 @@ Whether you're looking for **AI prompts for business**, **n8n workflow templates
 
 Maintained by **[implo.ai — The AI Asset Marketplace](https://implo.ai)** — where business owners buy ready-to-deploy AI assets and creators sell AI prompts, templates, workflows, and custom GPTs.
 
-🔗 **[Browse AI Assets on implo.ai](https://implo.ai)** · **[Sell AI Assets as a Creator](https://implo.ai/become-a-creator)** · **[Subscribe to The implo Insider Newsletter](https://newsletter.implo.ai)**
+🔗 **[Browse AI Assets on implo.ai](https://implo.ai)** · **[Sell AI Assets as a Creator](https://implo.ai/become-a-creator)**
 
 ---
 
